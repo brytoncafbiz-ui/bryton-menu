@@ -1487,6 +1487,22 @@
           "extra": 2000
         }
       ]
+    },
+    {
+      "id": "item-mxons8ck",
+      "category": "matcha",
+      "name": {
+        "id": "Matcha Latte",
+        "en": "Matcha Latte"
+      },
+      "description": {
+        "id": "",
+        "en": ""
+      },
+      "price": 30000,
+      "image": "",
+      "tags": [],
+      "available": true
     }
   ]
 }
