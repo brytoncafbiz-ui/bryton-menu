@@ -1473,22 +1473,6 @@
       ]
     },
     {
-      "id": "item-mxons8ck",
-      "category": "matcha",
-      "name": {
-        "id": "Matcha Latte",
-        "en": "Matcha Latte"
-      },
-      "description": {
-        "id": "",
-        "en": ""
-      },
-      "price": 30000,
-      "image": "",
-      "tags": [],
-      "available": true
-    },
-    {
       "id": "item-mxonwiqp",
       "category": "matcha",
       "name": {
@@ -1500,6 +1484,22 @@
         "en": ""
       },
       "price": 50000,
+      "image": "",
+      "tags": [],
+      "available": true
+    },
+    {
+      "id": "item-mxons8ck",
+      "category": "matcha",
+      "name": {
+        "id": "Matcha Latte",
+        "en": "Matcha Latte"
+      },
+      "description": {
+        "id": "",
+        "en": ""
+      },
+      "price": 30000,
       "image": "",
       "tags": [],
       "available": true
