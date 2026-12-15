@@ -439,22 +439,6 @@
       "available": true
     },
     {
-      "id": "item-mxonokql",
-      "category": "coffee",
-      "name": {
-        "id": "Matcha Latte",
-        "en": "Matcha Latte"
-      },
-      "description": {
-        "id": "",
-        "en": ""
-      },
-      "price": 30000,
-      "image": "",
-      "tags": [],
-      "available": true
-    },
-    {
       "id": "item-mw22u4sl",
       "category": "non-coffee",
       "name": {
