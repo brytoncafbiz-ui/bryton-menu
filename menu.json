@@ -20,6 +20,13 @@
       }
     },
     {
+      "id": "matcha",
+      "name": {
+        "id": "Matcha",
+        "en": "Matcha"
+      }
+    },
+    {
       "id": "tea",
       "name": {
         "id": "Teh",
@@ -80,13 +87,6 @@
       "name": {
         "id": "Condiments",
         "en": "Condiments"
-      }
-    },
-    {
-      "id": "matcha",
-      "name": {
-        "id": "Matcha",
-        "en": "Matcha"
       }
     }
   ],
