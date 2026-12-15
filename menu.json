@@ -1487,6 +1487,22 @@
       "image": "",
       "tags": [],
       "available": true
+    },
+    {
+      "id": "item-mxonwiqp",
+      "category": "matcha",
+      "name": {
+        "id": "Japan Premium Matcha",
+        "en": "Japan Premium Matcha"
+      },
+      "description": {
+        "id": "",
+        "en": ""
+      },
+      "price": 50000,
+      "image": "",
+      "tags": [],
+      "available": true
     }
   ]
 }
