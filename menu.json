@@ -81,6 +81,13 @@
         "id": "Condiments",
         "en": "Condiments"
       }
+    },
+    {
+      "id": "matcha",
+      "name": {
+        "id": "Matcha",
+        "en": "Matcha"
+      }
     }
   ],
   "items": [
@@ -428,6 +435,22 @@
         }
       ],
       "image": "images/espresso-mutaavno.jpg",
+      "tags": [],
+      "available": true
+    },
+    {
+      "id": "item-mxonokql",
+      "category": "coffee",
+      "name": {
+        "id": "Matcha Latte",
+        "en": "Matcha Latte"
+      },
+      "description": {
+        "id": "",
+        "en": ""
+      },
+      "price": 30000,
+      "image": "",
       "tags": [],
       "available": true
     },
